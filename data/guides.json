@@ -1,0 +1,31 @@
+{
+    "guides": [
+        {
+            "id": "1",
+            "name": "Ramesh Rawat",
+            "cities": [
+                "Uttarkashi",
+                "Rudraprayag"
+            ],
+            "phone": "919876543210"
+        },
+        {
+            "id": "2",
+            "name": "Deepak Negi",
+            "cities": [
+                "Chamoli",
+                "Uttarkashi"
+            ],
+            "phone": "919812345678"
+        },
+        {
+            "id": "3",
+            "name": "Mahesh Bisht",
+            "cities": [
+                "Dehradun",
+                "Chamoli"
+            ],
+            "phone": "919999888777"
+        }
+    ]
+}
